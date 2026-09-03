@@ -7,6 +7,6 @@ let alunos = [
     "Manu",
     "Maria",
     "Mercy"
-]
+];
 
 console.log (alunos.slice(0,3));

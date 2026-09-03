@@ -5,6 +5,6 @@ let alunos = [
     "Pamela",
     "Leticia",
     "Manu"
-]
+];
 
 console.log (alunos.indexOf("Kevin"));

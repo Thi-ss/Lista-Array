@@ -4,6 +4,6 @@ let frutas = [
     "Uva",
     "Banana",
     "Ameixa"
-]
+];
 
-console.log (frutas.includes("Banana"))
+console.log (frutas.includes("Banana"));

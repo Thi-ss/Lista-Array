@@ -1,3 +1,4 @@
-let frutas = ["Maçã", "Banana", "Laranja", "Uva", "Manga"];
+const frutas = ["Maçã", "Banana", "Laranja", "Uva", "Manga"];
 
-console.log (frutas.splice())
+console.log (`Removendo o item Laranja: ${frutas.splice(2, 1)}`);
+console.log (frutas);
